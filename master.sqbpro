@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="master.db" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="1100"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="facturas" custom_title="0" dock_id="1" table="4,8:mainfacturas"/><dock_state state="000000ff00000000fd00000001000000020000024800000215fc0100000001fb000000160064006f0063006b00420072006f00770073006500310100000000000002480000012300ffffff000002480000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings><table schema="main" name="facturas" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="35"/><column index="3" value="87"/><column index="4" value="143"/><column index="5" value="55"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name="SQL 1*">DROP TABLE IF EXISTS facturas;
+
+CREATE TABLE facturas (
+    id INTEGER PRIMARY KEY AUTOINCREMENT UNIQUE,
+    numero_factura INTEGER NOT NULL,
+    fecha DATE NOT NULL,
+    cliente TEXT NOT NULL,
+    total INTEGER NOT NULL
+);
+
+INSERT INTO facturas (numero_factura, fecha, cliente, total) VALUES
+(1001, '2026-08-01', 'Juan Pérez', 150000),
+(1002, '2026-08-02', 'María González', 85000),
+(1003, '2026-08-03', 'Carlos López', 230000),
+(1004, '2026-08-04', 'Ana Martínez', 12000),
+(1005, '2026-08-05', 'Pedro Sánchez', 450000),
+(1006, '2026-08-06', 'Lucía Fernández', 98000),
+(1007, '2026-08-07', 'Diego Gómez', 175000),
+(1008, '2026-08-08', 'Sofía Torres', 310000),
+(1009, '2026-08-09', 'Javier Díaz', 64000),
+(1010, '2026-08-10', 'Elena Ramírez', 520000),
+(1011, '2026-08-11', 'Gabriel Castro', 89000),
+(1012, '2026-08-12', 'Valentina Morales', 140000),
+(1013, '2026-08-13', 'Mateo Herrera', 210000),
+(1014, '2026-08-14', 'Camila Vargas', 95000),
+(1015, '2026-08-15', 'Nicolás Rojas', 380000);</sql><current_tab id="0"/></tab_sql></sqlb_project>
