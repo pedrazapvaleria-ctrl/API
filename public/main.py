@@ -42,3 +42,9 @@ def crear_factura(numero_factura: int, fecha: str, cliente: str, total: int):
     nuevo_id = cursor.lastrowid
     conn.close()
     return {"mensaje": "Factura creada correctamente", "id": nuevo_id}
+
+# ---------------------------------------------------------------------------------------
+
+@app.get("/productos")
+async def obtenerproductos() -> list[producto]:
+    conn = sqlite3.connect("master.db")
